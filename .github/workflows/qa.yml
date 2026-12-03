@@ -17,5 +17,6 @@ jobs:
           node --check session.js
           node --check queue.js
           node --check gnome42/extension.js
+          node --check gnome42/misc.js
       - name: Test recorder transitions
         run: node tests/session.test.cjs

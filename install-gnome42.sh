@@ -10,9 +10,10 @@ if [[ $# -eq 0 ]]; then
 fi
 
 install -d -m 700 "$target"
-for file in session.js queue.js misc.js stylesheet.css; do
+for file in session.js queue.js stylesheet.css; do
   install -m 644 "$here/$file" "$target/$file"
 done
+install -m 644 "$here/gnome42/misc.js" "$target/misc.js"
 install -m 644 "$here/gnome42/extension.js" "$target/extension.js"
 install -m 644 "$here/gnome42/metadata.json" "$target/metadata.json"
 echo "Variante GNOME 42 instalada em $target"
