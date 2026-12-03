@@ -1,5 +1,7 @@
 # Stopwatch
 
+> Integração pessoal com o Time Ledger: veja [CONTRATO_CARCARA.md](CONTRATO_CARCARA.md). A variante para GNOME 42 está em `gnome42/`; o código original 49–51 abaixo foi preservado.
+
 Simple stopwatch extension for Gnome 40-51.
 
 Tap the primary button to start/pause the watch, secondary or long press to reset it.
