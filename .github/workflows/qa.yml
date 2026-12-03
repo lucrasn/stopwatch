@@ -1,0 +1,21 @@
+name: QA
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  recorder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: |
+          node --check session.js
+          node --check queue.js
+          node --check gnome42/extension.js
+      - name: Test recorder transitions
+        run: node tests/session.test.cjs
