@@ -1,0 +1,7 @@
+{
+  "name": "Stopwatch Time Ledger",
+  "description": "Cronômetro com fila offline para o plugin Time Ledger do Obsidian.",
+  "uuid": "stopwatch-time@lucrasn.github.com",
+  "shell-version": ["42"],
+  "version": 1
+}
