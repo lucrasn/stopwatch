@@ -87,7 +87,6 @@ const Indicator = GObject.registerClass(class Indicator extends PanelMenu.Button
                     this.queue.save(this.recorder.state);
                     this.queue.publish(payload);
                     this.queue.save(null); this.recorder.state = null;
-                    Main.notify('Stopwatch', 'Sessão enviada à fila do Obsidian.');
                 }
             }
             this._render();
